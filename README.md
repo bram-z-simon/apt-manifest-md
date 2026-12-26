@@ -1,0 +1,1 @@
+Streams line-buffered package checksum manifest files into a Markdown table summarizing upgradable Debian packages.
