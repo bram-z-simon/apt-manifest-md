@@ -1,0 +1,5 @@
+# apt-manifest-md (bram-z-simon) local ignores
+*.log
+.DS_Store
+.pytest_cache/
+.idea/
